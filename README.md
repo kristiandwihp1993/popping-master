@@ -1,2 +1,2 @@
 # popping-master
-Popping Master - Satisfying Acne Browser Game
+Pencet Jerawat - Satisfying Acne Browser Game
